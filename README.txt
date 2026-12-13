@@ -36,3 +36,15 @@ v8 CHANGES
 v9 CHANGES
   - In-game gear icon (top-right, next to the alive/kills chips; Esc on keyboard) pauses the match and opens
     IN-MATCH / DISPLAY / SOUND settings, the HUD layout editor (CUSTOMIZE) and EXIT TO LOBBY. X resumes.
+
+v10 CHANGES (Cyber-Hunter-inspired, original designs)
+  - GLIDE: tap the wing button (or G) while airborne above ~2.5 m. Slow fall + forward speed, wings on avatar.
+  - HUNTER ABILITIES: pick in LOBBY (ABILITY): DASH (invulnerable burst), SHIELD (80% damage cut), SCAN (enemy markers through walls), JET (rocket lift).
+    In-match ability button (or Q) with cooldown ring. Both buttons can be moved in the HUD layout editor.
+  - AVATAR: cyber kit on every character (visor, shoulder plates, chest core, thruster pack, glide wings).
+  - MAP: ORIGIN CITY (core tower, stepped skyline rooftops, docks, terraces, reactor ruins, floating islands, monorail).
+  - Display filter: new "Cyber" colour grade.
+
+v11 CHANGES
+  - New map ISLAND CITY (lobby MAP list): floating island with white/red/orange district, tower cluster, arena ring,
+    helipad plazas, roads and water channels, rocky cliff rim. Same layout is exported as island_city.glb (open in Blender / any glTF viewer).
