@@ -32,3 +32,7 @@ v8 CHANGES
     DISPLAY (graphics, performance mode, high-res, shadow, filter, FPS, weather, time), SOUND (master volume, mute),
     ACCOUNT & BASIC (guest status, login placeholders, language, backup/restore, reset).
   - In-match: players-alive and kills chips (top-right). HUD editor: drag any action button, save.
+
+v9 CHANGES
+  - In-game gear icon (top-right, next to the alive/kills chips; Esc on keyboard) pauses the match and opens
+    IN-MATCH / DISPLAY / SOUND settings, the HUD layout editor (CUSTOMIZE) and EXIT TO LOBBY. X resumes.
