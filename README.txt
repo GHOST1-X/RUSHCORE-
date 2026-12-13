@@ -18,3 +18,17 @@ CONTROLS
 START: launch logo, then a character loading slideshow (tap SKIP or wait), then TAP TO START.
 
 LOBBY: LOBBY / LEGEND (suits, hair, outfits) / ARMORY (stats + inspect) / FINISHERS (rank-locked executions) / ONLINE (region, ping, friends, leaderboard - simulated, no live servers yet) / SETTINGS (preset, weather, time of day, FPS).
+
+v7 CHANGES
+  - Minimap: small circle (top-left); TAP it to expand to the full map with POI names, tap again to close.
+  - HUD: FIRE / JUMP / SLIDE / CROUCH / AIM / RELOAD / DODGE / EXECUTE are now icon-only circles in a thumb arc.
+  - New 3D maps (pick in LOBBY, above SOLO/SQUAD): ALPINE HAVEN (snow research base + helipad),
+    DUST TOWN (desert town, pylons, substation), NEON LOTUS (twin towers, lotus plaza, bay).
+
+v8 CHANGES
+  - Lobby restyled (Free Fire layout): profile/RP + LOGIN placeholder, tap-to-cycle MAP/MODE/WEATHER/TIME list,
+    bottom bar LEGEND/WEAPON/FINISHERS/ONLINE, big START button with match card. Works as GUEST (no login needed).
+  - SETTINGS (gear, top-right): IN-MATCH (look sensitivity, button size/opacity, minimap, double jump, HUD layout editor),
+    DISPLAY (graphics, performance mode, high-res, shadow, filter, FPS, weather, time), SOUND (master volume, mute),
+    ACCOUNT & BASIC (guest status, login placeholders, language, backup/restore, reset).
+  - In-match: players-alive and kills chips (top-right). HUD editor: drag any action button, save.
