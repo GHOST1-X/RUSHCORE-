@@ -48,3 +48,8 @@ v10 CHANGES (Cyber-Hunter-inspired, original designs)
 v11 CHANGES
   - New map ISLAND CITY (lobby MAP list): floating island with white/red/orange district, tower cluster, arena ring,
     helipad plazas, roads and water channels, rocky cliff rim. Same layout is exported as island_city.glb (open in Blender / any glTF viewer).
+
+v12 CHANGES
+  - AVATAR (lobby left list, 6th entry): CLASSIC / R-SERIES MALE / R-SERIES FEMALE. Blue-black tech jacket with R logo,
+    white belt, cargo pants with blue panels, blue/white sneakers, fingerless cyan-cuff gloves, curly hair (male) / long hair + ponytail (female).
+    Applies to the lobby hero and in-match player, fully animated on the existing rig.
